@@ -297,10 +297,8 @@ def profiles(df,var1,var2,nbin1,min1,max1,nbin2,min2,max2,weight='weight'):
 
     return profX,profX_err,profY,profY_err,profX_hist,profY_hist
 
-def main(ML_name):
+def main(ML_name,var1,var2,extra=''):
     #var setting
-    var1 = "abcdnet_score1"
-    var2 = "abcdnet_score2"
     nbin1, min1, max1 = 50, 0, 1
     nbin2, min2, max2 = 50, 0, 1
     weight = 'weight'
@@ -315,8 +313,8 @@ def main(ML_name):
     with open(learning_json) as f:
         learning_dict = json.load(f)
 
-    sig_files = [f'{result_dir}/output/cut_{year}_sig_abcdnet.root' for year in ['2016preVFP','2016postVFP','2017','2018']]
-    bkg_files = [f'{result_dir}/output/cut_{year}_bkg_abcdnet.root' for year in ['2016preVFP','2016postVFP','2017','2018']]
+    sig_files = [f'{result_dir}/output/cut_{year}_sig.root' for year in ['2016preVFP','2016postVFP','2017','2018']]
+    bkg_files = [f'{result_dir}/output/cut_{year}_bkg.root' for year in ['2016preVFP','2016postVFP','2017','2018']]
     df_sig = read_root(sig_files)
     df_bkg = read_root(bkg_files)
     df_sig = decode_sample_code(df_sig)
@@ -326,13 +324,13 @@ def main(ML_name):
     hist_sig_yield = book2D(df_sig,var1,[nbin1, min1, max1],var2,[nbin2, min2, max2],'hsig_weight',"signal scores",weight=weight)
     hist_bkg_count = book2D(df_bkg,var1,[nbin1, min1, max1],var2,[nbin2, min2, max2],'hbkg_count',"background scores (by count)",weight=None)
     hist_bkg_yield = book2D(df_bkg,var1,[nbin1, min1, max1],var2,[nbin2, min2, max2],'hbkg_weight',"background scores (weighted)",weight=weight)
-            
-    
-    output_root_file = f'{output_dir}/ABCDnet/result_{ML_name}.root'
+
+    output_root_file = f'{output_dir}/ABCDnet/result_{ML_name}_{extra}.root'
 
     # Check if the folder already exists
     create_folder(output_root_file)
     tfile = ROOT.TFile(output_root_file, "RECREATE")
+    print(f'created output file {output_root_file}')
 
     #save distribution plots
     tfile.cd()
@@ -614,7 +612,7 @@ def main(ML_name):
     idx1 +=1 
     idx2 +=1 
     for ix in range(idx1-space+1, idx1+space-1):  
-        for iy in range(idx2-4, idx2+4,2):
+        for iy in range(idx2-4, idx2+4):
             s = h_dict['sig']['value_D'].GetBinContent(ix,iy)
             b = h_dict['bkg']['pred'].GetBinContent(ix,iy)
             print(s,b)
@@ -677,8 +675,14 @@ if __name__=="__main__":
     ML_names = args.input_name
     ABCD_output_dict = read_config(double_training_result_path)
     
+    var_dict = {
+        key:[f'{key}_score1',f'{key}_score2'] for key in ['ep50','ep100','ep150','ep200','ep250','ep300']
+    }
+
     if ML_names == 'all':
         for ML_name in ABCD_output_dict.keys():
-            main(ML_name)
+            for ep,varpair in var_dict.items():
+                main(ML_name,varpair[0],varpair[1],extra=ep)
+
     else:
-        main(ML_names)
+        main(ML_names,var1='abcdnet_score1',var2='abcdnet_score2')
