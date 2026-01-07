@@ -1,5 +1,5 @@
 #current dir and output folder
-import os
+import os, sys
 script_dir = os.path.dirname(os.path.abspath(__file__))
 base_dir = os.path.dirname(script_dir)
 output_dir = os.path.join(base_dir, "output")
@@ -42,3 +42,16 @@ raw_sig_root = {
 #for ML: hpg outputs
 double_training_result_path = os.path.join(base_dir,'configs','ABCDnet','train_result_paths_double.yaml')
 ML_output_path = '/home/users/pyli/outputs/ABCD_trained/'
+
+#ewk project path: for drawing styles
+ewk_project_path = '/home/users/pyli/projects/analysis_VVH/coffea/ewkcoffea/analysis/vbs_vvh'
+def setup_ewkpath():
+    if ewk_project_path not in sys.path:
+        sys.path.insert(0, ewk_project_path)
+
+    import types
+    if 'ewkplt' not in sys.modules:
+        # Create a fake module pointing to the folder
+        ewktools_module = types.ModuleType('ewkplt')
+        ewktools_module.__path__ = [ewk_project_path]  # Python treats it like a package
+        sys.modules['ewkplt'] = ewktools_module
