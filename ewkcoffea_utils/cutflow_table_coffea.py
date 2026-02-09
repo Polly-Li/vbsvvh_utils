@@ -10,19 +10,19 @@ import argparse,os
 
 def main(json,output_name,blinded=False):
     data = json_to_dict(json)
-    data = data["yields"]
+    #data = data["yields"]
     cuts = list(data.keys())
     print(f"Cuts: {type(cuts)}, {cuts}")
     samples = list(data[cuts[0]].keys())
     #samples.remove('metric')
-    samples.remove('Background')
-    samples.insert(1, "Background")
-    samples.remove('metric')
-    samples.insert(2, "metric")
-    samples.remove('punzi')
-    #samples.insert(3, "punzi")
-    samples.remove('punzi_p1')
-    samples.insert(3,"med_limit")
+    # samples.remove('Background')
+    # samples.insert(1, "Background")
+    # samples.remove('metric')
+    # samples.insert(2, "metric")
+    # samples.remove('punzi')
+    # #samples.insert(3, "punzi")
+    # samples.remove('punzi_p1')
+    # samples.insert(3,"med_limit")
     if blinded:
         samples.remove('data')
 
@@ -35,7 +35,7 @@ def main(json,output_name,blinded=False):
     for c in cuts:
         #counts = [c] + [data[c][sample][0] for sample in samples]
         #count_table.append(counts)
-        med_limit[c] = run_combine(data[c]["Signal"][0],data[c]["Signal"][0]+data[c]['Background'][0],data[c]["Signal"][0]+data[c]['Background'][0])
+        med_limit[c] = run_combine(data[c]["Signal"][0],data[c]["Signal"][0]+data[c]['Background'][0],uncertainty_bkg=data[c]['Background'][1],obs=data[c]["Signal"][0]+data[c]['Background'][0]) #TODO fix, now taking bkg uncertainty =0 
         data[c]["med_limit"] = [med_limit[c]['m']]
         print(f"Cuts {c}: limit result {med_limit[c]}")
         yields = [c] + [data[c][sample][0] for sample in samples]

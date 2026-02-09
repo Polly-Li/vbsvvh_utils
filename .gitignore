@@ -4,5 +4,6 @@
 **/*.out
 __pycache__/
 output/
+backup/
 
 abcdnet_utils/input_config.json

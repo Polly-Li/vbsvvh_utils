@@ -1,0 +1,21 @@
+imax 4 number of channels
+jmax 1 number of backgrounds
+kmax * number of nuisance parameters
+--------------------------------------------------------------------------------------------------------------------------------
+bin             A               B               C               D                  
+observation     <obsa>          <obsb>          <obsc>          <obsd>
+--------------------------------------------------------------------------------------------------------------------------------
+bin             A               B               C               D               A               B               C               D 
+process         Sig             Sig             Sig             Sig             bkg             bkg             bkg             bkg
+process         1               1               1               1               1               1               1               1
+rateParam       <siga>          <sigb>          <sigc>          <sigd>          <bkga>          <bkgb>          <bkgc>          <bkgd>
+--------------------------------------------------------------------------------------------------------------------------------
+bkgA    lnN     -               -               -               -               <err_bkga>      -               -               -
+bkgB    lnN     -               -               -               -               -               <err_bkgb>      -               -
+bkgC    lnN     -               -               -               -               -               -               <err_bkgc>      -
+bkgD    lnN     -               -               -               -               -               -               -               <err_bkgd>
+--------------------------------------------------------------------------------------------------------------------------------
+A rateParam         A       bkg (@0*@1/@2) B,C,D
+B rateParam         B       bkg  <bkg_b>
+C rateParam         C       bkg  <bkg_c>
+D rateParam         D       bkg  <bkg_d>

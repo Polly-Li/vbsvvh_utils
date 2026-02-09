@@ -46,6 +46,9 @@ ML_output_path = '/home/users/pyli/outputs/ABCD_trained/'
 #ewk project path: for drawing styles
 ewk_project_path = '/home/users/pyli/projects/analysis_VVH/coffea/ewkcoffea/analysis/vbs_vvh'
 def setup_ewkpath():
+    """
+    So that stuff from ewkcoffea analysis project can be called with ewkplt alias e.g. ewkplt.plotter_utils
+    """
     if ewk_project_path not in sys.path:
         sys.path.insert(0, ewk_project_path)
 

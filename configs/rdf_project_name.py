@@ -54,11 +54,13 @@ projects = {
     #'MET_pt_dphi' : ['has_vbs_pair','MET_pt','MET_dphi'],
     #'MET_pt_dphi_enjet' : ['has_vbs_pair','MET_pt','MET_dphi','has_enough_jets_met'],
     #'MET_hasH_pt_dphi' : ['has_vbs_pair','MET_pt','MET_dphi','has_enough_jets_met','loose_H'],
-    #'MET_hasHV_pt_dphi' : ['has_vbs_pair','MET_pt','has_enough_jets_met','loose_H','loose_V1'],
+    #'MET_hasHV_pt_dphi' : ['has_vbs_pair','MET_pt','has_en
+    # ough_jets_met','loose_H','loose_V1'],
     #'full_MET_triga' : ['has_vbs_pair','MET_pt','MET_dphi','has_enough_jets_met','loose_H','loose_V1','met_trig_a'],
     #'full_MET_trigb' : ['has_vbs_pair','MET_pt','MET_dphi','has_enough_jets_met','loose_H','loose_V1','met_trig_b'],
     'checking_met300':['MET_trigger','has_enough_jets_met','ak4_bveto','met300_sel','met300_cf'],
-    'MET_objsel':['MET_trigger','MET_pt','met_sig_20','has_vbs','ak4_bveto','loose_H','loose_V1'],
+    'MET_basicsel':['MET_trigger','has_vbs','has_enough_jets_met'],
+    'MET_objsel':['MET_trigger','MET_pt_100','met_sig_20','has_vbs','ak4_bveto','loose_H','loose_V1'],
 
     'MET_met300_7':['objsel',"MET_pt_300", 'vbsdeta_6', "HMET_dphi_p6", "V1MET_dphi_p6", "HScore_p6","V1Score_p6","vbsj_Mjj_1250"],
 
@@ -102,6 +104,7 @@ cut_definition = {
     #'full_hadronic_cuts' :'pass_event_filter','HLT_PFHT','nGoodAK4 + 2 * nGoodAK8 >= 8','n_vbs_pair > 0','HiggsScore > 0','V1Score > 0','V2Score > 0',
     #'full_hadronic_cuts' :'pass_event_filter','nGoodAK4 + 2 * nGoodAK8 >= 6','n_vbs_pair > 0','HiggsScore > 0','V1Score > 0','V2Score > 0',
     'MET_pt' : 'Met_pt>100',
+    'MET_pt_100' : 'Met_pt>100',
     'MET_dphi' : 'met_fatjet_dphi > 0.4',
     'MET_significance' : 'Met_significance > 100',
     'MET_pt_200':'Met_pt>200',

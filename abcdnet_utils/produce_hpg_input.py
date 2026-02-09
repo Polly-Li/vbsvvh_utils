@@ -66,6 +66,5 @@ def main(project, save_all):
 
 
 if __name__ =="__main__":
-    
     save_all = True
     main(project_name,save_all)

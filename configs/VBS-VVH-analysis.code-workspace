@@ -1,0 +1,33 @@
+{
+	"folders": [
+		{
+			"name": "VBS-VVH-analysis",
+			"path": "../../analysis_VVH/VBS-VVH-analysis"
+		},
+		{
+			"name": "vbsvvh_utils",
+			"path": ".."
+		},
+		{
+			"name": "vbs_vvh",
+			"path": "../../analysis_VVH/coffea/ewkcoffea/analysis/vbs_vvh"
+		},
+		{
+			"name": "coffea_scripts",
+			"path": "../../analysis_VVH/coffea_scripts"
+		},
+		{
+			"path": "../../analysis_VVH/rdf_scripts"
+		},
+		{
+			"path": "../../../VVHjj"
+		},
+		{
+			"path": "../../../outputs"
+		},
+		{
+			"path": "../../analysis_VVH/coffea"
+		}
+	],
+	"settings": {}
+}

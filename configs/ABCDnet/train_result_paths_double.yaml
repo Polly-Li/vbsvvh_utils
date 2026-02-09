@@ -8,14 +8,192 @@
 #   learning_json: '/home/users/pyli/outputs/ABCD_trained/MET_medcut_withsamplename/lambda9/lambda9_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.001_discolambda9_history.json'
 #   output_epoch: 120
 
-lambda10_withscores: #training with scores
-  config_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/lambda10_withscores/lambda10_withscores_17722969_config.json'
-  learning_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/lambda10_withscores/lambda10_withscores_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.001_discolambda10_history.json'
-  output_epoch: 70
+# lambda10_withscores: #training with scores
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/lambda10_withscores/lambda10_withscores_17722969_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/lambda10_withscores/lambda10_withscores_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.001_discolambda10_history.json'
+#   output_epoch: 70
 
 
-lambda10_withoutscores: #training without scores
-  config_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/lambda10/lambda10_17559020_config.json'
-  learning_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/lambda10/lambda10_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.001_discolambda10_history.json'
-  output_epoch: 150
+# lambda10_withoutscores: #training without scores
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/lambda10/lambda10_17559020_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/lambda10/lambda10_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.001_discolambda10_history.json'
+#   output_epoch: 150
     
+
+# lambda10_withscores_allep: #training with scores
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/withscore_output_for_testing/lambda10_withscores_17722969_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/withscore_output_for_testing/lambda10_withscores_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.001_discolambda10_history.json'
+#   output_epoch: 70
+
+
+# lambda10_withoutscores_allep: #training without scores
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/noscore_output_for_testing/lambda10_17559020_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/c2v2_noscores/noscore_output_for_testing/lambda10_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.001_discolambda10_history.json'
+#   output_epoch: 150
+    
+# param_study_lambda10:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda10/lambda10_18354163_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda10/lambda10_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.001_discolambda10_history.json'
+#   output_epoch: 0
+
+# param_study_lambda10_lowrate:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda10_lowrate/lambda10_lowrate_18357599_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda10_lowrate/lambda10_lowrate_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0001_discolambda10_history.json'
+
+# param_study_lambda10_highrate:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda10_highrate/lambda10_highrate_18362396_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda10_highrate/lambda10_highrate_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.002_discolambda10_history.json'
+#   output_epoch: 0
+
+# test2:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/test2/test2_18566073_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/test2/test2_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0003_discolambda10_history.json'
+#   output_epoch: 0
+
+# test: #the training name is test but this is lambda10 
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/test/test_18566073_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/test/test_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0003_discolambda10_history.json'
+#   output_epoch: 0
+
+# lambda3:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda3/lambda3_18591141_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda3/lambda3_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda3_history.json'
+#   output_epoch: 0
+
+# lambda500: 
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda50/lambda50_18591141_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda50/lambda50_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda500_history.json'
+#   output_epoch: 0
+
+# lambda5:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda5/lambda5_18592629_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda5/lambda5_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+#   output_epoch: 0
+
+# lambda15:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda15/lambda15_18591141_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda15/lambda15_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda15_history.json'
+#   output_epoch: 0
+
+# lambda20:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda20/lambda20_18591141_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda20/lambda20_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda20_history.json'
+#   output_epoch: 0
+
+# lambda30:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda30/lambda30_18591141_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda30/lambda30_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda30_history.json'
+#   output_epoch: 0
+  
+# lambda30_power2:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda30_power2/lambda30_power2_18592629_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda30_power2/lambda30_power2_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda30_history.json'
+#   output_epoch: 0
+
+# lambda40:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda40/lambda40_18592629_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda40/lambda40_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda40_history.json'
+#   output_epoch: 0
+
+# lambda40_power2:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda40_power2/lambda40_power2_18592629_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda40_power2/lambda40_power2_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda40_history.json'
+#   output_epoch: 0
+
+# lambda50_power2:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda50_power2/lambda50_power2_18592629_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/param_study/lambda50_power2/lambda50_power2_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda50_history.json'
+#   output_epoch: 0
+
+
+# lambda5_4batch:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_longep/lambda5_longep_18704340_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_longep/lambda5_longep_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+#   output_epoch: 0
+
+# lambda5_2batch:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_2batch/lambda5_2batch_18797712_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_2batch/lambda5_2batch_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+#   output_epoch: 0
+
+# lambda5_5batch:
+#  config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_5batch/lambda5_5batch_19029716_config.json'
+#  learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_5batch/lambda5_5batch_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda10_history.json'
+
+# lambda5_2batch:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_2batch/lambda5_2batch_19028377_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_2batch/lambda5_2batch_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+
+# lambda5_5batch:
+#  config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_5batch/lambda5_5batch_19029716_config.json'
+#  learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_5batch/lambda5_5batch_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda10_history.json'
+
+# lambda5_6batch:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_6batch/lambda5_6batch_19029716_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_6batch/lambda5_6batch_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+#   output_epoch: 0
+
+# lambda6_8batch:
+#   config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_8batch/lambda5_8batch_19032419_config.json'
+#   learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda5_8batch/lambda5_8batch_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+#   output_epoch: 0
+
+# 3batch:
+#  config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/3batch/3batch_19057646_config.json'
+#  learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/3batch/3batch_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+ 
+# 8batch:
+#  config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/8batch/8batch_19433450_config.json'
+#  learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/8batch/8batch_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+
+# 10batch:
+#  config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/10batch/10batch_19672601_config.json'
+#  learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/10batch/10batch_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+
+# 16A_17:
+#  config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/16A_17/16A_17_19386191_config.json'
+#  learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/16A_17/16A_17_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+
+# 16B_18:
+#  config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/16B_18/16B_18_19386191_config.json'
+#  learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/16B_18/16B_18_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+
+# lambda1:
+#  config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda1/lambda1_20467576_config.json'
+#  learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda1/lambda1_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda1_history.json'
+
+# lambda25:
+#  config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda25/lambda25_20467576_config.json'
+#  learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/lambda25/lambda25_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda25_history.json'
+
+# 4batch:
+#  config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/4batch/4batch_19057646_config.json'
+#  learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/4batch/4batch_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+ 
+# 4batch_reweighted:
+#  config_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/4batch_reweighted/4batch_19057646_config.json'
+#  learning_json: '/home/users/pyli/outputs/ABCD_trained/overtrain_study/4batch_reweighted/4batch_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda5_history.json'
+ 
+# removed_high_weight:
+#   config_json: '/data/userdata/pyli/projects/VVHjj/outputs/ABCD_trained/weight_leq1/weight_leq1_24256578_config.json'
+#   learning_json: '/data/userdata/pyli/projects/VVHjj/outputs/ABCD_trained/weight_leq1/weight_leq1_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda10_history.json'
+
+# MCweight:
+#  config_json: '/data/userdata/pyli/projects/VVHjj/outputs/ABCD_trained/pt300/MCweight/MCweight_24310224_config.json'
+#  learning_json: '/data/userdata/pyli/projects/VVHjj/outputs/ABCD_trained/pt300/MCweight/MCweight_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda10_history.json'
+
+# noweight:
+#  config_json: '/data/userdata/pyli/projects/VVHjj/outputs/ABCD_trained/pt300/noweight/noweight_24310224_config.json'
+#  learning_json: '/data/userdata/pyli/projects/VVHjj/outputs/ABCD_trained/pt300/noweight/noweight_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda10_history.json'
+ 
+# # weight_allnormed:
+#  config_json: '/data/userdata/pyli/projects/VVHjj/outputs/ABCD_trained/pt300/weight_allnormed/weight_allnormed_24313744_config.json'
+#  learning_json: '/data/userdata/pyli/projects/VVHjj/outputs/ABCD_trained/pt300/weight_allnormed/weight_allnormed_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda10_history.json'
+
+no_norm: 
+ config_json: '/data/userdata/pyli/projects/VVHjj/outputs/pt300/no_norm/no_norm_24445215_config.json'
+ learning_json: '/data/userdata/pyli/projects/VVHjj/outputs/pt300/no_norm/no_norm_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda10_history.json'
+
+# count_norm: #only norming part?
+#  config_json: '/data/userdata/pyli/projects/VVHjj/outputs/test_weight/count_norm/count_norm_24447619_config.json'
+#  learning_json: '/data/userdata/pyli/projects/VVHjj/outputs/test_weight/count_norm/count_norm_modelLeakyNeuralNetwork_nhidden3_hiddensize64_lrConstantLR0.0005_discolambda10_history.json'

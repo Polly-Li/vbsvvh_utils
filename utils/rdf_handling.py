@@ -35,6 +35,7 @@ def apply_filters(df_, filters):
 
 def calculate_weight(df, sample_category,weight_SM = False):
     '''create a new column "event_weight" in df'''
+    import sys
     if check_column(df,"weight"):
         return df
     else:
@@ -133,7 +134,8 @@ def decode_sample_code(df, sample_name_setting=paths.sample_name_csv_file):
         ROOT._decode_sample_code_declared = True  # marker attribute
 
     # Define new column
-    df = df.Define("sample_name", "decode_sample_code(sample_code)")
+    df = define_column(df,"sample_name", "decode_sample_code(sample_code)")
+    df = define_column(df,"name", "decode_sample_code(sample_code)")
     return df
 
 

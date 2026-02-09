@@ -79,7 +79,7 @@ def oring_sample_names(sample_type):
     if sample_type not in sample_names:
         raise ValueError(f"Sample name '{sample_type}' not found in sample_names dictionary.")
     
-    return " || ".join(f"sample_name == \"{name}\"" for name in sample_names[sample_type])
+    return " || ".join(f"name == \"{name}\"" for name in sample_names[sample_type])
 
 def filter_sample_type(df,sample_type):
     '''return df.Filter(sample_type) e.g. QCD'''

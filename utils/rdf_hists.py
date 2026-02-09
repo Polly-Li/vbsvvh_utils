@@ -17,6 +17,7 @@ def bookHistogram(df, variable, ranges, name, title,  weight = "weight"):
     # double 	xup 
     # )	
     hist_model = ROOT.ROOT.RDF.TH1DModel(name, title, nbin, xlow, xup)
+    
     # Return the histogram object
     
     if weight is None:

@@ -8,7 +8,6 @@ from utils.common_utils import rounding
 
 
 def csv_to_table(csv_files, output_file, set_roundoff,order_col=None,needed_columns=None):
-
     def get_max_text_length(df):
         """Return the max length of content in any column or cell"""
         max_len = max([len(str(col)) for col in df.columns])
@@ -59,7 +58,7 @@ def csv_to_table(csv_files, output_file, set_roundoff,order_col=None,needed_colu
                 df = reorder_by_column(df,order_col)
             # Estimate size
             max_text_len = get_max_text_length(df)
-            col_width = max(1.2, max_text_len / 10)  # heuristic scaling
+            col_width = max(1.5, max_text_len / 10)  # heuristic scaling
             fig_width = col_width * len(df.columns)
             fig_height = max(2, 0.4 * len(df))  # minimum height
 

@@ -3,9 +3,11 @@ jmax *  number of backgrounds
 kmax *  number of nuisance parameters (sources of systematic uncertainties)
 -------------------------------------------
 bin bin1
-observation 0
+observation 2
 -------------------------------------------
 bin       bin1  bin1
 process   sig   bkg
 process   0     1
-rate      1.0   1.0
+rate      2  2
+------------------------------------
+closure lnN - 1.1

@@ -133,3 +133,4 @@ def c_to_jpg(canvas, file_name):
 
     canvas.Update()
     canvas.Print(file_name)
+    print(f"Saved plot at {file_name}")

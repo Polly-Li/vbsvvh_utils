@@ -54,7 +54,7 @@ def plot_two_graphs(file1, graph1_name, file2, graph2_name,legends, output_name=
 
 
 if __name__ == "__main__":
-    # Example usage: adjust file and graph names
+
     file1 = "/home/users/pyli/outputs/ABCD_trained/c2v1p5_noscores/lambda9/result_plots2.root"
     graph1_name = "ROC/ROC1"
     file2 = "/home/users/pyli/outputs/ABCD_trained/c2v1p5_noscores/lambda10/result_plots2.root"

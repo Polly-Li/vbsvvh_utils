@@ -4,7 +4,14 @@ import sys, os
  # general purposed functions
 def create_folder(file_name):
     if not os.path.exists(file_name):
-        os.makedirs(file_name, exist_ok=True)
+        os.makedirs( os.path.dirname(file_name), exist_ok=True)
+
+def get_basename(file):
+    """
+    input: path/to/file/basename.extension
+    return basename without extension
+    """
+    return os.path.splitext(os.path.basename(file))[0]
 
 # csv and json 
 def json_to_dict(file_name):
@@ -41,7 +48,6 @@ def csv_to_arr(file_name):
 
 def save_dict_to_json(data_dict, file_name):
     import json
-    from funcs.common import create_folder
     """save a (nested) json as json with given file path+name"""
 
     create_folder(file_name)
@@ -86,7 +92,7 @@ def rounding(val, n=4):
     else:
         return val
 
-def print_table(array, header=None):
+def print_table(array, header=None,align="l"):
     '''Print a 2D array as a table. Format numeric entries in scientific notation with 4 sig. fig.'''
     
     from prettytable import PrettyTable
@@ -102,7 +108,7 @@ def print_table(array, header=None):
             else:
                 formatted_row.append(str(val))
         table.add_row(formatted_row)
-
+    table.align = align
     print(table)
 
 def print_dict_table(data_dict, header=None):
@@ -142,3 +148,8 @@ def print_dict_table(data_dict, header=None):
     print(table)
 
 
+# def setting_up_ewkcoffea_path(ewkcoffea_vvh_path):
+#     """getting drawing tools from ewkcoffea vbsvvh for consistent bkg color"""
+#     import sys, os
+#     if ewkcoffea_vvh_path not in sys.path:
+#         sys.path.insert(0, ewkcoffea_vvh_path)
